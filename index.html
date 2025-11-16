@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX Fitness - Transform Your Body</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">APEX</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#programs">Classes</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+        </ul>
+        <button class="nav-cta" onclick="scrollToJoin()">Join Now</button>
+        <div class="mobile-menu-toggle" id="mobileMenuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="nav-links">
+            <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
+            <li><a href="#programs" onclick="closeMobileMenu()">Programs</a></li>
+            <li><a href="#programs" onclick="closeMobileMenu()">Classes</a></li>
+            <li><a href="#pricing" onclick="closeMobileMenu()">Pricing</a></li>
+        </ul>
+        <button class="nav-cta" onclick="scrollToJoin(); closeMobileMenu();">Join Now</button>
+    </div>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag">🔥 No Pain No Gain</span>
+            <h1>UNLEASH YOUR <span class="highlight">POWER</span></h1>
+            <p>Transform your body, elevate your mind, and become the strongest version of yourself. Join the elite fitness community today.</p>
+            <div class="hero-buttons">
+                <button class="primary-btn" onclick="scrollToJoin()">Start Free Trial</button>
+                <button class="secondary-btn" onclick="scrollToPrograms()">View Programs</button>
+            </div>
+        </div>
+        <div class="hero-image">💪</div>
+    </section>
+
+    <section class="stats">
+        <div class="stats-grid" id="stats">
+            <div class="stat-card">
+                <div class="stat-number" data-target="10000">1000</div>
+                <div class="stat-label">Members Strong</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="50">50</div>
+                <div class="stat-label">Expert Trainers</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="100">100</div>
+                <div class="stat-label">Classes Weekly</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="15">15</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="programs" id="programs">
+        <div class="section-header">
+            <span class="section-tag">Our Programs</span>
+            <h2>Choose Your Path</h2>
+            <p>From beginner to advanced, we have the perfect program for your fitness journey</p>
+        </div>
+
+        <div class="programs-grid">
+            <div class="program-card">
+                <span class="program-icon">🏋️</span>
+                <h3>Strength Training</h3>
+                <p>Build muscle, increase power, and transform your physique with our proven strength programs.</p>
+                <ul class="program-features">
+                    <li>Progressive overload plans</li>
+                    <li>Olympic lifting techniques</li>
+                    <li>Powerlifting fundamentals</li>
+                    <li>Personalized coaching</li>
+                </ul>
+                <button class="program-btn" onclick="handleEnroll('Strength Training')">Enroll Now</button>
+            </div>
+
+            <div class="program-card">
+                <span class="program-icon">🔥</span>
+                <h3>HIIT Cardio</h3>
+                <p>Burn fat fast with high-intensity interval training designed to maximize calorie burn.</p>
+                <ul class="program-features">
+                    <li>Metabolic conditioning</li>
+                    <li>Explosive movements</li>
+                    <li>Fat burning workouts</li>
+                    <li>Group energy sessions</li>
+                </ul>
+                <button class="program-btn" onclick="handleEnroll('HIIT Cardio')">Enroll Now</button>
+            </div>
+
+            <div class="program-card">
+                <span class="program-icon">🥊</span>
+                <h3>Combat Fitness</h3>
+                <p>Channel your warrior spirit with boxing, kickboxing, and martial arts conditioning.</p>
+                <ul class="program-features">
+                    <li>Boxing fundamentals</li>
+                    <li>Kickboxing techniques</li>
+                    <li>Self-defense training</li>
+                    <li>Combat conditioning</li>
+                </ul>
+                <button class="program-btn" onclick="handleEnroll('Combat Fitness')">Enroll Now</button>
+            </div>
+
+            <div class="program-card">
+                <span class="program-icon">🧘</span>
+                <h3>Mobility & Recovery</h3>
+                <p>Enhance flexibility, prevent injuries, and optimize recovery with our mobility programs.</p>
+                <ul class="program-features">
+                    <li>Dynamic stretching</li>
+                    <li>Yoga fusion classes</li>
+                    <li>Foam rolling sessions</li>
+                    <li>Injury prevention</li>
+                </ul>
+                <button class="program-btn" onclick="handleEnroll('Mobility & Recovery')">Enroll Now</button>
+            </div>
+
+            <div class="program-card">
+                <span class="program-icon">⚡</span>
+                <h3>Athletic Performance</h3>
+                <p>Train like a pro athlete with sports-specific conditioning and performance training.</p>
+                <ul class="program-features">
+                    <li>Speed & agility drills</li>
+                    <li>Plyometric training</li>
+                    <li>Sport-specific moves</li>
+                    <li>Competition prep</li>
+                </ul>
+                <button class="program-btn" onclick="handleEnroll('Athletic Performance')">Enroll Now</button>
+            </div>
+
+            <div class="program-card">
+                <span class="program-icon">🎯</span>
+                <h3>Body Transformation</h3>
+                <p>Complete body recomposition with nutrition coaching and personalized training plans.</p>
+                <ul class="program-features">
+                    <li>Custom meal plans</li>
+                    <li>Body composition tracking</li>
+                    <li>1-on-1 coaching</li>
+                    <li>Progress accountability</li>
+                </ul>
+                <button class="program-btn" onclick="handleEnroll('Body Transformation')">Enroll Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="join" >
+        <div class="cta-content" id="pricing">
+            <h2>Start Your Transformation Today</h2>
+            <p>Join thousands who've already transformed their lives. Get your first week FREE!</p>
+            <form class="cta-form" onsubmit="handleSubmit(event)">
+                <input type="text" class="cta-input" placeholder="Your Name" required>
+                <input type="email" class="cta-input" placeholder="Your Email" required>
+                <button type="submit" class="cta-submit">Claim Free Week</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
